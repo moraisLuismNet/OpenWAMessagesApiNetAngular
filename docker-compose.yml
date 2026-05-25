@@ -1,0 +1,49 @@
+services:
+  openwamessagesapi:
+    build:
+      context: ./OpenWAMessagesApiNet
+      dockerfile: Dockerfile
+    ports:
+      - "5265:80"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__SqlServer=Server=sqlserver;Database=OpenWAMessagesDb;User=sa;Password=YourStrongPassword123!;TrustServerCertificate=True;MultipleActiveResultSets=True
+      - WhatsAppProviders__OpenWA__BaseUrl=http://host.docker.internal:2785/api
+      - WhatsAppProviders__OpenWA__ApiKey=owa_k1_3b8d48bfb7bb52b07ba68f4f6863f3c5f8afa8c7437799f2779551c0637c538e
+    depends_on:
+      - sqlserver
+    networks:
+      - openwamessagesnet
+
+  openwamessagesangular:
+    build:
+      context: ./OpenWAMessagesAngular
+      dockerfile: Dockerfile
+    ports:
+      - "4200:80"
+    environment:
+      - NODE_ENV=development
+    depends_on:
+      - openwamessagesapi
+    networks:
+      - openwamessagesnet
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      - SA_PASSWORD=YourStrongPassword123!
+      - ACCEPT_EULA=Y
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    networks:
+      - openwamessagesnet
+
+volumes:
+  sqlserver_data:
+
+networks:
+  openwamessagesnet:
+    driver: bridge

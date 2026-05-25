@@ -1,0 +1,114 @@
+2026-05-18 19:48:37.401 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:48:37.519 +02:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5034: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+ ---> System.Net.Sockets.SocketException (10048): Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-18 19:48:37.543 +02:00 [FTL] Application terminated unexpectedly
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5034: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+ ---> System.Net.Sockets.SocketException (10048): Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Program.<Main>$(String[] args) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Program.cs:line 222
+2026-05-18 19:49:35.602 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:49:36.266 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 234ms
+2026-05-18 19:49:36.285 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 259.7483 ms
+2026-05-18 19:49:41.348 +02:00 [INF] GET /swagger/index.html responded 200 in 205ms
+2026-05-18 19:49:41.606 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 464.6659 ms
+2026-05-18 19:49:41.722 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 64ms
+2026-05-18 19:49:41.725 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 67.2192 ms
+2026-05-18 19:50:04.736 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 404 in 2681ms
+2026-05-18 19:50:04.743 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 404 in 2687.9666 ms
+2026-05-18 19:52:18.011 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:52:18.491 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 198ms
+2026-05-18 19:52:18.505 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 213.6447 ms
+2026-05-18 19:52:21.029 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 404 in 2484ms
+2026-05-18 19:52:21.038 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 404 in 2492.9814 ms
+2026-05-18 19:52:23.843 +02:00 [INF] GET /swagger/index.html responded 200 in 131ms
+2026-05-18 19:52:23.846 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 133.7860 ms
+2026-05-18 19:52:24.089 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 39ms
+2026-05-18 19:52:24.094 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 43.6684 ms
+2026-05-18 19:53:05.549 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 404 in 2141ms
+2026-05-18 19:53:05.553 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 404 in 2145.3548 ms
+2026-05-18 19:53:45.606 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:53:46.369 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 279ms
+2026-05-18 19:53:46.379 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 298.4912 ms
+2026-05-18 19:53:48.789 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2369ms
+2026-05-18 19:53:48.794 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2374.7934 ms
+2026-05-18 19:53:51.039 +02:00 [INF] GET /swagger/index.html responded 200 in 150ms
+2026-05-18 19:53:51.238 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 349.7342 ms
+2026-05-18 19:53:51.781 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 81ms
+2026-05-18 19:53:51.791 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 91.7811 ms
+2026-05-18 19:53:58.701 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2094ms
+2026-05-18 19:53:58.704 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2097.6563 ms
+2026-05-18 19:54:02.079 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 43ms
+2026-05-18 19:54:02.084 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 48.2353 ms
+2026-05-18 19:54:13.325 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2082ms
+2026-05-18 19:54:13.332 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2090.0232 ms
+2026-05-18 19:54:23.377 +02:00 [INF] POST /api/auth/login responded 200 in 648ms
+2026-05-18 19:54:23.379 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 649.8902 ms
+2026-05-18 19:54:25.917 +02:00 [INF] Session 'whatsapp-session-4bae1243' found with status 'ready', UUID=88c053f2-5082-41c0-9120-d3a1cd894f3a
+2026-05-18 19:54:28.143 +02:00 [INF] POST /api/messages responded 201 in 4731ms
+2026-05-18 19:54:28.147 +02:00 [INF] HTTP POST /api/messages responded 201 in 4737.4123 ms
+2026-05-18 19:56:49.212 +02:00 [INF] POST /api/auth/register responded 200 in 775ms
+2026-05-18 19:56:49.215 +02:00 [INF] HTTP POST /api/auth/register responded 200 in 778.5693 ms
+2026-05-18 19:57:01.180 +02:00 [INF] GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2056ms
+2026-05-18 19:57:01.183 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-4bae1243 responded 400 in 2059.7945 ms
+2026-05-18 19:57:50.673 +02:00 [INF] POST /api/messages responded 401 in 12ms
+2026-05-18 19:57:50.678 +02:00 [INF] HTTP POST /api/messages responded 401 in 17.2385 ms
+2026-05-18 19:58:03.516 +02:00 [INF] GET /api/admin/session responded 200 in 2157ms
+2026-05-18 19:58:03.518 +02:00 [INF] HTTP GET /api/admin/session responded 200 in 2160.5147 ms
+2026-05-18 19:58:44.593 +02:00 [INF] POST /api/auth/login responded 200 in 548ms
+2026-05-18 19:58:44.597 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 552.1365 ms
+2026-05-18 19:59:09.856 +02:00 [INF] Session 'whatsapp-session-4bae1243' found with status 'ready', UUID=88c053f2-5082-41c0-9120-d3a1cd894f3a
+2026-05-18 19:59:12.323 +02:00 [INF] POST /api/messages responded 201 in 4591ms
+2026-05-18 19:59:12.327 +02:00 [INF] HTTP POST /api/messages responded 201 in 4595.2926 ms
+2026-05-18 20:07:19.851 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 27ms
+2026-05-18 20:07:19.855 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 31.2400 ms
+2026-05-18 20:13:27.280 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 11ms
+2026-05-18 20:13:27.284 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 14.3575 ms

@@ -1,0 +1,88 @@
+2026-05-18 19:29:59.848 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:30:00.057 +02:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5034: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+ ---> System.Net.Sockets.SocketException (10048): Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-18 19:30:00.277 +02:00 [FTL] Application terminated unexpectedly
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5034: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+ ---> System.Net.Sockets.SocketException (10048): Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Program.<Main>$(String[] args) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Program.cs:line 222
+2026-05-18 19:31:37.399 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:31:37.868 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 190ms
+2026-05-18 19:31:37.879 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 205.3301 ms
+2026-05-18 19:31:38.850 +02:00 [INF] POST /api/auth/login responded 200 in 918ms
+2026-05-18 19:31:38.856 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 924.7763 ms
+2026-05-18 19:31:42.115 +02:00 [INF] Session 'mi-sesion' not found, creating...
+2026-05-18 19:31:42.164 +02:00 [INF] Session 'mi-sesion' created: UUID=34822709-a455-413f-ba3e-e9412e64883c
+2026-05-18 19:31:53.190 +02:00 [INF] GET /swagger/index.html responded 200 in 107ms
+2026-05-18 19:31:53.193 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 110.4773 ms
+2026-05-18 19:31:53.836 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 33ms
+2026-05-18 19:31:53.838 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 36.0296 ms
+2026-05-18 19:31:58.016 +02:00 [INF] POST /api/messages responded 201 in 19121ms
+2026-05-18 19:31:58.018 +02:00 [INF] HTTP POST /api/messages responded 201 in 19123.5400 ms
+2026-05-18 19:32:28.475 +02:00 [INF] GET /api/admin/session responded 200 in 2184ms
+2026-05-18 19:32:28.480 +02:00 [INF] HTTP GET /api/admin/session responded 200 in 2189.4769 ms
+2026-05-18 19:33:36.691 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-18 19:33:38.764 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 533ms
+2026-05-18 19:33:38.790 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 563.9749 ms
+2026-05-18 19:33:40.644 +02:00 [INF] POST /api/auth/login responded 200 in 1714ms
+2026-05-18 19:33:40.647 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 1719.2707 ms
+2026-05-18 19:33:42.103 +02:00 [INF] GET /swagger/index.html responded 200 in 178ms
+2026-05-18 19:33:42.112 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 186.6051 ms
+2026-05-18 19:33:42.392 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 36ms
+2026-05-18 19:33:42.423 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 67.5927 ms
+2026-05-18 19:33:43.279 +02:00 [INF] Session 'whatsapp-session-4bae1243' found with status 'ready', UUID=88c053f2-5082-41c0-9120-d3a1cd894f3a
+2026-05-18 19:33:45.782 +02:00 [INF] POST /api/messages responded 201 in 5116ms
+2026-05-18 19:33:45.786 +02:00 [INF] HTTP POST /api/messages responded 201 in 5120.9894 ms
+2026-05-18 19:33:51.449 +02:00 [INF] GET /api/admin/session responded 200 in 2171ms
+2026-05-18 19:33:51.452 +02:00 [INF] HTTP GET /api/admin/session responded 200 in 2174.4336 ms
+2026-05-18 19:35:49.588 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 17ms
+2026-05-18 19:35:49.590 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 19.8029 ms

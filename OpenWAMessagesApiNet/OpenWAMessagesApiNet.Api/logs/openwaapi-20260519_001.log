@@ -1,0 +1,7 @@
+2026-05-19 14:56:32.175 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 14:56:35.825 +02:00 [INF] GET /swagger/index.html responded 200 in 154ms
+2026-05-19 14:56:35.834 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 166.9116 ms
+2026-05-19 14:56:36.055 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 145ms
+2026-05-19 14:56:36.055 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 145.7591 ms
+2026-05-19 14:58:43.493 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 11ms
+2026-05-19 14:58:43.494 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 11.8867 ms

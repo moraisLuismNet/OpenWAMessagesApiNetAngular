@@ -1,0 +1,14 @@
+2026-05-19 14:24:22.102 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 14:24:24.299 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 1748ms
+2026-05-19 14:24:24.305 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 1755.6175 ms
+2026-05-19 14:24:26.192 +02:00 [INF] GET /swagger/index.html responded 200 in 83ms
+2026-05-19 14:24:26.313 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 204.3662 ms
+2026-05-19 14:24:26.362 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 16ms
+2026-05-19 14:24:26.363 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 18.3242 ms
+2026-05-19 14:45:29.157 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 14:45:34.355 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 3542ms
+2026-05-19 14:45:34.671 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3858.1299 ms
+2026-05-19 14:45:35.256 +02:00 [INF] GET /swagger/index.html responded 200 in 185ms
+2026-05-19 14:45:35.307 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 236.9804 ms
+2026-05-19 14:45:35.525 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 29ms
+2026-05-19 14:45:35.539 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 43.6074 ms

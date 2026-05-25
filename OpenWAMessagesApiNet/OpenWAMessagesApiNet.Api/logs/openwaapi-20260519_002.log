@@ -1,0 +1,722 @@
+2026-05-19 15:01:02.471 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:01:02.954 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 85ms
+2026-05-19 15:01:02.958 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 91.5377 ms
+2026-05-19 15:01:06.372 +02:00 [INF] GET /swagger/index.html responded 200 in 78ms
+2026-05-19 15:01:06.387 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 94.2797 ms
+2026-05-19 15:01:06.543 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 13ms
+2026-05-19 15:01:06.547 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 17.8811 ms
+2026-05-19 15:02:33.541 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 1ms
+2026-05-19 15:02:33.544 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 4.4706 ms
+2026-05-19 15:02:34.172 +02:00 [INF] POST /api/auth/login responded 200 in 623ms
+2026-05-19 15:02:34.174 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 625.3029 ms
+2026-05-19 15:02:34.198 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:02:34.199 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:02:34.200 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 1.6154 ms
+2026-05-19 15:02:34.201 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 2.2594 ms
+2026-05-19 15:02:34.309 +02:00 [INF] GET /api/users responded 200 in 106ms
+2026-05-19 15:02:34.311 +02:00 [INF] HTTP GET /api/users responded 200 in 107.7968 ms
+2026-05-19 15:02:34.452 +02:00 [INF] GET /api/messages responded 200 in 248ms
+2026-05-19 15:02:34.454 +02:00 [INF] HTTP GET /api/messages responded 200 in 250.5678 ms
+2026-05-19 15:02:44.714 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:02:44.717 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 3.1773 ms
+2026-05-19 15:02:44.727 +02:00 [INF] GET /api/users responded 200 in 5ms
+2026-05-19 15:02:44.729 +02:00 [INF] HTTP GET /api/users responded 200 in 7.5105 ms
+2026-05-19 15:03:02.201 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:03:02.203 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.7130 ms
+2026-05-19 15:03:04.669 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'disconnected', UUID=26d0a184-8b32-4334-97be-19827056a3d4
+2026-05-19 15:03:37.428 +02:00 [INF] POST /api/messages responded 201 in 35222ms
+2026-05-19 15:03:37.430 +02:00 [INF] HTTP POST /api/messages responded 201 in 35224.0510 ms
+2026-05-19 15:03:38.944 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:03:38.945 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:03:38.946 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.0559 ms
+2026-05-19 15:03:38.947 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 2.2323 ms
+2026-05-19 15:03:38.961 +02:00 [INF] GET /api/users responded 200 in 7ms
+2026-05-19 15:03:38.962 +02:00 [INF] HTTP GET /api/users responded 200 in 9.0532 ms
+2026-05-19 15:03:38.963 +02:00 [INF] GET /api/messages responded 200 in 8ms
+2026-05-19 15:03:38.965 +02:00 [INF] HTTP GET /api/messages responded 200 in 10.6759 ms
+2026-05-19 15:04:43.278 +02:00 [INF] OPTIONS /api/auditlogs responded 204 in 0ms
+2026-05-19 15:04:43.280 +02:00 [INF] HTTP OPTIONS /api/auditlogs responded 204 in 2.1694 ms
+2026-05-19 15:04:43.293 +02:00 [ERR] An unhandled exception occurred
+System.InvalidOperationException: Unable to resolve service for type 'OpenWAMessagesApiNet.Domain.Interfaces.IAuditLogRepository' while attempting to activate 'OpenWAMessagesApiNet.Api.Controllers.AuditLogsController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method340(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at OpenWAMessagesApiNet.Api.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\RequestLoggingMiddleware.cs:line 19
+   at OpenWAMessagesApiNet.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-19 15:04:43.314 +02:00 [INF] HTTP GET /api/auditlogs responded 400 in 30.5100 ms
+2026-05-19 15:04:56.921 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:04:56.924 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.8817 ms
+2026-05-19 15:04:56.934 +02:00 [INF] GET /api/users responded 200 in 3ms
+2026-05-19 15:04:56.935 +02:00 [INF] HTTP GET /api/users responded 200 in 5.1982 ms
+2026-05-19 15:04:58.695 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:04:58.695 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:04:58.697 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.5382 ms
+2026-05-19 15:04:58.698 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 3.3231 ms
+2026-05-19 15:04:58.704 +02:00 [INF] GET /api/users responded 200 in 3ms
+2026-05-19 15:04:58.708 +02:00 [INF] HTTP GET /api/users responded 200 in 6.5418 ms
+2026-05-19 15:04:58.712 +02:00 [INF] GET /api/messages responded 200 in 10ms
+2026-05-19 15:04:58.714 +02:00 [INF] HTTP GET /api/messages responded 200 in 12.3587 ms
+2026-05-19 15:05:25.184 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:05:25.185 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:05:25.187 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.3772 ms
+2026-05-19 15:05:25.188 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 2.8652 ms
+2026-05-19 15:05:25.194 +02:00 [INF] GET /api/users responded 200 in 3ms
+2026-05-19 15:05:25.196 +02:00 [INF] HTTP GET /api/users responded 200 in 4.7134 ms
+2026-05-19 15:05:25.196 +02:00 [INF] GET /api/messages responded 200 in 3ms
+2026-05-19 15:05:25.199 +02:00 [INF] HTTP GET /api/messages responded 200 in 6.0641 ms
+2026-05-19 15:23:12.893 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'initializing', UUID=26d0a184-8b32-4334-97be-19827056a3d4
+2026-05-19 15:23:12.902 +02:00 [WRN] Start session returned "BadRequest"
+2026-05-19 15:23:14.455 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3616ms
+2026-05-19 15:23:14.456 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3617.7698 ms
+2026-05-19 15:23:41.459 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'initializing', UUID=26d0a184-8b32-4334-97be-19827056a3d4
+2026-05-19 15:23:41.468 +02:00 [WRN] Start session returned "BadRequest"
+2026-05-19 15:23:43.027 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3608ms
+2026-05-19 15:23:43.028 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3609.8380 ms
+2026-05-19 15:23:43.051 +02:00 [INF] GET /favicon.ico responded 404 in 0ms
+2026-05-19 15:23:43.052 +02:00 [INF] HTTP GET /favicon.ico responded 404 in 2.3186 ms
+2026-05-19 15:24:06.258 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'initializing', UUID=26d0a184-8b32-4334-97be-19827056a3d4
+2026-05-19 15:24:06.269 +02:00 [WRN] Start session returned "BadRequest"
+2026-05-19 15:24:07.818 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3606ms
+2026-05-19 15:24:07.820 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3608.1571 ms
+2026-05-19 15:24:38.887 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'initializing', UUID=26d0a184-8b32-4334-97be-19827056a3d4
+2026-05-19 15:24:38.899 +02:00 [WRN] Start session returned "BadRequest"
+2026-05-19 15:24:40.452 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3611ms
+2026-05-19 15:24:40.454 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3613.0345 ms
+2026-05-19 15:25:23.605 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'initializing', UUID=26d0a184-8b32-4334-97be-19827056a3d4
+2026-05-19 15:25:23.618 +02:00 [WRN] Start session returned "BadRequest"
+2026-05-19 15:25:25.162 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3598ms
+2026-05-19 15:25:25.163 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3599.7210 ms
+2026-05-19 15:26:09.713 +02:00 [INF] Session 'whatsapp-session-test123' not found, creating...
+2026-05-19 15:26:09.756 +02:00 [INF] Session 'whatsapp-session-test123' created: UUID=ea467a36-cbe1-4079-bca5-cd7bad1b0811
+2026-05-19 15:26:16.032 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 8399ms
+2026-05-19 15:26:16.036 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 8403.2501 ms
+2026-05-19 15:26:46.252 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'ready', UUID=ea467a36-cbe1-4079-bca5-cd7bad1b0811
+2026-05-19 15:26:47.801 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3590ms
+2026-05-19 15:26:47.802 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3591.3457 ms
+2026-05-19 15:30:10.569 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:30:11.994 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 130ms
+2026-05-19 15:30:12.002 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 138.6287 ms
+2026-05-19 15:31:06.220 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:31:06.823 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 122ms
+2026-05-19 15:31:06.828 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 129.9667 ms
+2026-05-19 15:32:08.129 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:32:12.479 +02:00 [INF] GET /swagger/index.html responded 200 in 156ms
+2026-05-19 15:32:12.585 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 265.6116 ms
+2026-05-19 15:32:12.810 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 171ms
+2026-05-19 15:32:12.813 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 174.7438 ms
+2026-05-19 15:32:17.354 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 17ms
+2026-05-19 15:32:17.356 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 19.4704 ms
+2026-05-19 15:32:34.503 +02:00 [INF] Session 'whatsapp-session-test123' not found, creating...
+2026-05-19 15:32:34.539 +02:00 [INF] Session 'whatsapp-session-test123' created: UUID=90fd901d-da2d-42c7-8075-842b7cbbc137
+2026-05-19 15:32:37.161 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'initializing', UUID=90fd901d-da2d-42c7-8075-842b7cbbc137
+2026-05-19 15:32:37.185 +02:00 [WRN] Start session returned "BadRequest", deleting stuck session 'whatsapp-session-test123' and recreating...
+2026-05-19 15:32:37.308 +02:00 [INF] Session 'whatsapp-session-test123' not found, creating...
+2026-05-19 15:32:37.326 +02:00 [INF] Session 'whatsapp-session-test123' created: UUID=11ee29cb-7c54-4521-8c51-4798d53b7549
+2026-05-19 15:32:38.791 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 6477ms
+2026-05-19 15:32:38.793 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 6479.6729 ms
+2026-05-19 15:32:44.982 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 9852ms
+2026-05-19 15:32:44.984 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 9853.5884 ms
+2026-05-19 15:33:04.505 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3587ms
+2026-05-19 15:33:04.507 +02:00 [INF] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 404 in 3588.4964 ms
+2026-05-19 15:33:28.042 +02:00 [INF] OPTIONS /api/messages responded 204 in 1ms
+2026-05-19 15:33:28.042 +02:00 [INF] OPTIONS /api/users responded 204 in 1ms
+2026-05-19 15:33:28.044 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 3.1094 ms
+2026-05-19 15:33:28.045 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 4.6457 ms
+2026-05-19 15:33:28.256 +02:00 [INF] GET /api/users responded 200 in 204ms
+2026-05-19 15:33:28.258 +02:00 [INF] HTTP GET /api/users responded 200 in 206.4569 ms
+2026-05-19 15:33:28.413 +02:00 [INF] GET /api/messages responded 200 in 364ms
+2026-05-19 15:33:28.415 +02:00 [INF] HTTP GET /api/messages responded 200 in 366.8272 ms
+2026-05-19 15:33:36.886 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:33:36.888 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.4277 ms
+2026-05-19 15:33:36.898 +02:00 [INF] GET /api/users responded 200 in 5ms
+2026-05-19 15:33:36.900 +02:00 [INF] HTTP GET /api/users responded 200 in 7.1525 ms
+2026-05-19 15:33:48.220 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:33:48.222 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.7953 ms
+2026-05-19 15:33:52.715 +02:00 [INF] POST /api/messages responded 201 in 4489ms
+2026-05-19 15:33:52.716 +02:00 [INF] HTTP POST /api/messages responded 201 in 4490.9934 ms
+2026-05-19 15:33:54.240 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:33:54.241 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:33:54.241 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 1.6236 ms
+2026-05-19 15:33:54.243 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 2.0009 ms
+2026-05-19 15:33:54.252 +02:00 [INF] GET /api/users responded 200 in 6ms
+2026-05-19 15:33:54.254 +02:00 [INF] HTTP GET /api/users responded 200 in 8.5212 ms
+2026-05-19 15:33:54.256 +02:00 [INF] GET /api/messages responded 200 in 6ms
+2026-05-19 15:33:54.259 +02:00 [INF] HTTP GET /api/messages responded 200 in 10.0117 ms
+2026-05-19 15:34:27.173 +02:00 [INF] OPTIONS /api/auditlogs responded 204 in 0ms
+2026-05-19 15:34:27.176 +02:00 [INF] HTTP OPTIONS /api/auditlogs responded 204 in 3.1118 ms
+2026-05-19 15:34:27.186 +02:00 [ERR] An unhandled exception occurred
+System.InvalidOperationException: Unable to resolve service for type 'OpenWAMessagesApiNet.Domain.Interfaces.IAuditLogRepository' while attempting to activate 'OpenWAMessagesApiNet.Api.Controllers.AuditLogsController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method339(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at OpenWAMessagesApiNet.Api.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\RequestLoggingMiddleware.cs:line 19
+   at OpenWAMessagesApiNet.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-19 15:34:27.200 +02:00 [INF] HTTP GET /api/auditlogs responded 400 in 20.7802 ms
+2026-05-19 15:37:45.063 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:37:45.064 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:37:45.065 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 1.9652 ms
+2026-05-19 15:37:45.066 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.8337 ms
+2026-05-19 15:37:45.078 +02:00 [INF] GET /api/users responded 200 in 6ms
+2026-05-19 15:37:45.080 +02:00 [INF] HTTP GET /api/users responded 200 in 8.5167 ms
+2026-05-19 15:37:45.089 +02:00 [INF] GET /api/messages responded 200 in 15ms
+2026-05-19 15:37:45.091 +02:00 [INF] HTTP GET /api/messages responded 200 in 17.5476 ms
+2026-05-19 15:40:58.087 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:40:58.091 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:40:58.103 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 17.6999 ms
+2026-05-19 15:40:58.105 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 13.9243 ms
+2026-05-19 15:40:58.138 +02:00 [INF] GET /api/users responded 200 in 12ms
+2026-05-19 15:40:58.142 +02:00 [INF] HTTP GET /api/users responded 200 in 17.2169 ms
+2026-05-19 15:40:58.148 +02:00 [INF] GET /api/messages responded 200 in 12ms
+2026-05-19 15:40:58.149 +02:00 [INF] HTTP GET /api/messages responded 200 in 13.8997 ms
+2026-05-19 15:41:03.154 +02:00 [INF] OPTIONS /api/auditlogs responded 204 in 0ms
+2026-05-19 15:41:03.157 +02:00 [INF] HTTP OPTIONS /api/auditlogs responded 204 in 2.7714 ms
+2026-05-19 15:41:03.162 +02:00 [ERR] An unhandled exception occurred
+System.InvalidOperationException: Unable to resolve service for type 'OpenWAMessagesApiNet.Domain.Interfaces.IAuditLogRepository' while attempting to activate 'OpenWAMessagesApiNet.Api.Controllers.AuditLogsController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method339(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at OpenWAMessagesApiNet.Api.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\RequestLoggingMiddleware.cs:line 19
+   at OpenWAMessagesApiNet.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-19 15:41:03.169 +02:00 [INF] HTTP GET /api/auditlogs responded 400 in 8.5892 ms
+2026-05-19 15:41:20.753 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:41:20.768 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 15.7036 ms
+2026-05-19 15:41:20.785 +02:00 [INF] GET /api/users responded 200 in 13ms
+2026-05-19 15:41:20.788 +02:00 [INF] HTTP GET /api/users responded 200 in 16.4417 ms
+2026-05-19 15:41:22.732 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:41:22.733 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:41:22.735 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.6804 ms
+2026-05-19 15:41:22.736 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 4.0124 ms
+2026-05-19 15:41:22.749 +02:00 [INF] GET /api/users responded 200 in 2ms
+2026-05-19 15:41:22.752 +02:00 [INF] HTTP GET /api/users responded 200 in 5.9664 ms
+2026-05-19 15:41:22.762 +02:00 [INF] GET /api/messages responded 200 in 14ms
+2026-05-19 15:41:22.763 +02:00 [INF] HTTP GET /api/messages responded 200 in 15.7840 ms
+2026-05-19 15:41:50.157 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 15:41:50.158 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 1.6740 ms
+2026-05-19 15:41:50.672 +02:00 [INF] POST /api/auth/login responded 200 in 511ms
+2026-05-19 15:41:50.674 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 513.4751 ms
+2026-05-19 15:44:24.905 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:44:28.495 +02:00 [INF] GET /swagger/index.html responded 200 in 130ms
+2026-05-19 15:44:28.516 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 153.3998 ms
+2026-05-19 15:44:28.651 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 128ms
+2026-05-19 15:44:28.651 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 74ms
+2026-05-19 15:44:28.654 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 131.0822 ms
+2026-05-19 15:44:28.656 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 78.6337 ms
+2026-05-19 15:44:40.590 +02:00 [ERR] An unhandled exception occurred
+System.UnauthorizedAccessException: Invalid credentials
+   at OpenWAMessagesApiNet.Infrastructure.Auth.AuthService.LoginAsync(LoginDto loginDto) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Infrastructure\Auth\AuthService.cs:line 29
+   at OpenWAMessagesApiNet.Api.Controllers.AuthController.Login(LoginDto loginDto) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Controllers\AuthController.cs:line 24
+   at lambda_method47(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at OpenWAMessagesApiNet.Api.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\RequestLoggingMiddleware.cs:line 19
+   at OpenWAMessagesApiNet.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-19 15:44:40.645 +02:00 [INF] HTTP POST /api/auth/login responded 401 in 278.3998 ms
+2026-05-19 15:44:52.976 +02:00 [INF] POST /api/auth/login responded 200 in 354ms
+2026-05-19 15:44:52.978 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 357.0835 ms
+2026-05-19 15:44:53.024 +02:00 [INF] GET /api/auditlogs responded 403 in 32ms
+2026-05-19 15:44:53.026 +02:00 [INF] HTTP GET /api/auditlogs responded 403 in 33.7662 ms
+2026-05-19 15:45:38.903 +02:00 [INF] POST /api/auth/login responded 200 in 249ms
+2026-05-19 15:45:38.904 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 251.2079 ms
+2026-05-19 15:45:58.704 +02:00 [INF] GET /api/users responded 200 in 53ms
+2026-05-19 15:45:58.706 +02:00 [INF] HTTP GET /api/users responded 200 in 55.9016 ms
+2026-05-19 15:46:47.088 +02:00 [INF] DELETE /api/users/admin@test.com responded 204 in 157ms
+2026-05-19 15:46:47.090 +02:00 [INF] HTTP DELETE /api/users/admin@test.com responded 204 in 158.8406 ms
+2026-05-19 15:46:55.462 +02:00 [INF] GET /api/users responded 200 in 6ms
+2026-05-19 15:46:55.464 +02:00 [INF] HTTP GET /api/users responded 200 in 8.0461 ms
+2026-05-19 15:47:06.730 +02:00 [INF] DELETE /api/users/admin2@mail.com responded 204 in 15ms
+2026-05-19 15:47:06.731 +02:00 [INF] HTTP DELETE /api/users/admin2@mail.com responded 204 in 16.2007 ms
+2026-05-19 15:47:26.069 +02:00 [INF] DELETE /api/users/admin2@test.com responded 204 in 5ms
+2026-05-19 15:47:26.071 +02:00 [INF] HTTP DELETE /api/users/admin2@test.com responded 204 in 6.8549 ms
+2026-05-19 15:47:28.548 +02:00 [INF] GET /api/users responded 200 in 3ms
+2026-05-19 15:47:28.549 +02:00 [INF] HTTP GET /api/users responded 200 in 4.5832 ms
+2026-05-19 15:47:47.869 +02:00 [ERR] An exception occurred in the database while saving changes for context type 'OpenWAMessagesApiNet.Infrastructure.Persistence.EF.AppDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Instrucción DELETE en conflicto con la restricción REFERENCE 'FK_Messages_Users_UserId'. El conflicto ha aparecido en la base de datos 'OpenWAMessagesDb', tabla 'dbo.Messages', column 'UserId'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnlyAsync(Int32 commandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:b238f9f6-ba1f-49f7-bf9c-00a4d6626d2c
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Instrucción DELETE en conflicto con la restricción REFERENCE 'FK_Messages_Users_UserId'. El conflicto ha aparecido en la base de datos 'OpenWAMessagesDb', tabla 'dbo.Messages', column 'UserId'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnlyAsync(Int32 commandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:b238f9f6-ba1f-49f7-bf9c-00a4d6626d2c
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-05-19 15:47:47.877 +02:00 [ERR] An unhandled exception occurred
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Instrucción DELETE en conflicto con la restricción REFERENCE 'FK_Messages_Users_UserId'. El conflicto ha aparecido en la base de datos 'OpenWAMessagesDb', tabla 'dbo.Messages', column 'UserId'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetWithRowsAffectedOnlyAsync(Int32 commandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:b238f9f6-ba1f-49f7-bf9c-00a4d6626d2c
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at OpenWAMessagesApiNet.Infrastructure.Persistence.EF.AppDbContext.SaveChangesAsync(CancellationToken cancellationToken) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Infrastructure\Persistence\EF\AppDbContext.cs:line 38
+   at OpenWAMessagesApiNet.Infrastructure.Persistence.EF.EFUnitOfWork.CompleteAsync() in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Infrastructure\Persistence\EF\EFUnitOfWork.cs:line 22
+   at OpenWAMessagesApiNet.Application.Services.UserService.DeleteAsync(String email) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Application\Services\UserService.cs:line 59
+   at OpenWAMessagesApiNet.Api.Controllers.UsersController.Delete(String email) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Controllers\UsersController.cs:line 54
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at OpenWAMessagesApiNet.Api.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\RequestLoggingMiddleware.cs:line 19
+   at OpenWAMessagesApiNet.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in E:\CODE\OpenWAMessagesApiNet\OpenWAMessagesApiNet.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-19 15:47:47.888 +02:00 [ERR] HTTP DELETE /api/users/test@mail.com responded 500 in 59.3511 ms
+2026-05-19 15:48:15.840 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 15:48:15.842 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.6162 ms
+2026-05-19 15:48:16.041 +02:00 [INF] POST /api/auth/login responded 200 in 195ms
+2026-05-19 15:48:16.043 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 197.5247 ms
+2026-05-19 15:48:16.061 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:48:16.063 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 1.9802 ms
+2026-05-19 15:48:16.064 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:48:16.067 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 3.2793 ms
+2026-05-19 15:48:16.072 +02:00 [INF] GET /api/users responded 200 in 5ms
+2026-05-19 15:48:16.074 +02:00 [INF] HTTP GET /api/users responded 200 in 6.7923 ms
+2026-05-19 15:48:16.229 +02:00 [INF] GET /api/messages responded 200 in 158ms
+2026-05-19 15:48:16.231 +02:00 [INF] HTTP GET /api/messages responded 200 in 160.1834 ms
+2026-05-19 15:48:25.868 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:48:25.870 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.4085 ms
+2026-05-19 15:48:25.879 +02:00 [INF] GET /api/users responded 200 in 4ms
+2026-05-19 15:48:25.881 +02:00 [INF] HTTP GET /api/users responded 200 in 6.5224 ms
+2026-05-19 15:48:27.712 +02:00 [INF] OPTIONS /api/auditlogs responded 204 in 0ms
+2026-05-19 15:48:27.714 +02:00 [INF] HTTP OPTIONS /api/auditlogs responded 204 in 2.1218 ms
+2026-05-19 15:48:27.763 +02:00 [INF] GET /api/auditlogs responded 200 in 45ms
+2026-05-19 15:48:27.764 +02:00 [INF] HTTP GET /api/auditlogs responded 200 in 46.9580 ms
+2026-05-19 15:48:38.345 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 15:48:38.347 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.1970 ms
+2026-05-19 15:48:38.540 +02:00 [INF] POST /api/auth/login responded 200 in 188ms
+2026-05-19 15:48:38.542 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 190.5842 ms
+2026-05-19 15:50:41.687 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:50:42.008 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 98ms
+2026-05-19 15:50:42.013 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 104.7184 ms
+2026-05-19 15:50:45.619 +02:00 [INF] GET /swagger/index.html responded 200 in 118ms
+2026-05-19 15:50:45.637 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 136.7244 ms
+2026-05-19 15:50:45.773 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 18ms
+2026-05-19 15:50:45.775 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 20.5338 ms
+2026-05-19 15:51:13.883 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 1ms
+2026-05-19 15:51:13.885 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.6689 ms
+2026-05-19 15:51:14.479 +02:00 [INF] POST /api/auth/login responded 200 in 589ms
+2026-05-19 15:51:14.482 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 591.7272 ms
+2026-05-19 15:51:14.508 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:51:14.509 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:51:14.509 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 1.5750 ms
+2026-05-19 15:51:14.510 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.4017 ms
+2026-05-19 15:51:14.560 +02:00 [INF] GET /api/users responded 200 in 47ms
+2026-05-19 15:51:14.562 +02:00 [INF] HTTP GET /api/users responded 200 in 49.0500 ms
+2026-05-19 15:51:14.707 +02:00 [INF] GET /api/messages responded 200 in 193ms
+2026-05-19 15:51:14.709 +02:00 [INF] HTTP GET /api/messages responded 200 in 195.1024 ms
+2026-05-19 15:51:31.014 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 15:51:31.016 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 1.8528 ms
+2026-05-19 15:51:31.364 +02:00 [INF] POST /api/auth/login responded 200 in 345ms
+2026-05-19 15:51:31.366 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 347.2892 ms
+2026-05-19 15:56:05.703 +02:00 [INF] OPTIONS /api/messages/my responded 204 in 0ms
+2026-05-19 15:56:05.705 +02:00 [INF] HTTP OPTIONS /api/messages/my responded 204 in 1.5771 ms
+2026-05-19 15:56:05.744 +02:00 [INF] GET /api/messages/my responded 200 in 35ms
+2026-05-19 15:56:05.746 +02:00 [INF] HTTP GET /api/messages/my responded 200 in 37.8315 ms
+2026-05-19 15:56:22.069 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 15:56:22.071 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 1.5391 ms
+2026-05-19 15:56:22.281 +02:00 [INF] POST /api/auth/login responded 200 in 207ms
+2026-05-19 15:56:22.284 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 210.4577 ms
+2026-05-19 15:56:22.298 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 15:56:22.299 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 15:56:22.303 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 5.3934 ms
+2026-05-19 15:56:22.304 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 5.3584 ms
+2026-05-19 15:56:22.318 +02:00 [INF] GET /api/users responded 200 in 10ms
+2026-05-19 15:56:22.320 +02:00 [INF] HTTP GET /api/users responded 200 in 12.4095 ms
+2026-05-19 15:56:22.328 +02:00 [INF] GET /api/messages responded 200 in 17ms
+2026-05-19 15:56:22.330 +02:00 [INF] HTTP GET /api/messages responded 200 in 19.6400 ms
+2026-05-19 15:56:41.923 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 15:56:41.925 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 2.0307 ms
+2026-05-19 15:56:42.148 +02:00 [INF] POST /api/auth/login responded 200 in 219ms
+2026-05-19 15:56:42.149 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 221.2829 ms
+2026-05-19 15:56:42.159 +02:00 [INF] OPTIONS /api/messages/my responded 204 in 0ms
+2026-05-19 15:56:42.161 +02:00 [INF] HTTP OPTIONS /api/messages/my responded 204 in 1.3220 ms
+2026-05-19 15:56:42.171 +02:00 [INF] GET /api/messages/my responded 200 in 7ms
+2026-05-19 15:56:42.173 +02:00 [INF] HTTP GET /api/messages/my responded 200 in 9.2575 ms
+2026-05-19 15:59:06.404 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 15:59:10.152 +02:00 [INF] GET /swagger/index.html responded 200 in 164ms
+2026-05-19 15:59:10.167 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 180.6027 ms
+2026-05-19 15:59:10.322 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 199ms
+2026-05-19 15:59:10.329 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 206.8991 ms
+2026-05-19 15:59:10.337 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 21ms
+2026-05-19 15:59:10.339 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 23.6340 ms
+2026-05-19 16:02:18.441 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 16:02:21.958 +02:00 [INF] GET /swagger/index.html responded 200 in 132ms
+2026-05-19 16:02:21.971 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 147.6795 ms
+2026-05-19 16:02:22.199 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 143ms
+2026-05-19 16:02:22.202 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 146.6090 ms
+2026-05-19 16:02:22.966 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 27ms
+2026-05-19 16:02:22.968 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 30.5727 ms
+2026-05-19 16:06:56.848 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 16:06:57.097 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 92ms
+2026-05-19 16:06:57.102 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 98.7694 ms
+2026-05-19 16:07:00.281 +02:00 [INF] GET /swagger/index.html responded 200 in 56ms
+2026-05-19 16:07:00.282 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 58.4772 ms
+2026-05-19 16:07:00.395 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 21ms
+2026-05-19 16:07:00.396 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 22.9179 ms
+2026-05-19 16:09:35.950 +02:00 [INF] OPTIONS /api/messages/my responded 204 in 2ms
+2026-05-19 16:09:35.953 +02:00 [INF] HTTP OPTIONS /api/messages/my responded 204 in 5.4409 ms
+2026-05-19 16:09:36.533 +02:00 [INF] GET /api/messages/my responded 200 in 571ms
+2026-05-19 16:09:36.535 +02:00 [INF] HTTP GET /api/messages/my responded 200 in 573.7258 ms
+2026-05-19 16:25:07.902 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 16:25:10.290 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 1770ms
+2026-05-19 16:25:10.295 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 1777.3785 ms
+2026-05-19 16:25:12.551 +02:00 [INF] GET /swagger/index.html responded 200 in 136ms
+2026-05-19 16:25:12.553 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 138.6652 ms
+2026-05-19 16:25:12.804 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 24ms
+2026-05-19 16:25:12.836 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 56.3654 ms
+2026-05-19 16:29:57.039 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 3ms
+2026-05-19 16:29:57.040 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 5.6065 ms
+2026-05-19 16:29:57.883 +02:00 [INF] POST /api/auth/login responded 200 in 835ms
+2026-05-19 16:29:57.886 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 839.0615 ms
+2026-05-19 16:29:57.903 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 16:29:57.903 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 16:29:57.904 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 1.6769 ms
+2026-05-19 16:29:57.905 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.9557 ms
+2026-05-19 16:29:58.039 +02:00 [INF] GET /api/users responded 200 in 130ms
+2026-05-19 16:29:58.043 +02:00 [INF] HTTP GET /api/users responded 200 in 133.8880 ms
+2026-05-19 16:29:58.201 +02:00 [INF] GET /api/messages responded 200 in 291ms
+2026-05-19 16:29:58.202 +02:00 [INF] HTTP GET /api/messages responded 200 in 292.4949 ms
+2026-05-19 16:30:45.618 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 16:30:45.620 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.3870 ms
+2026-05-19 16:30:45.631 +02:00 [INF] GET /api/users responded 200 in 7ms
+2026-05-19 16:30:45.632 +02:00 [INF] HTTP GET /api/users responded 200 in 9.2600 ms
+2026-05-19 16:31:46.602 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 16:31:46.602 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 16:31:46.603 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.5984 ms
+2026-05-19 16:31:46.604 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 2.6895 ms
+2026-05-19 16:31:46.616 +02:00 [INF] GET /api/users responded 200 in 6ms
+2026-05-19 16:31:46.618 +02:00 [INF] HTTP GET /api/users responded 200 in 8.5918 ms
+2026-05-19 16:31:46.623 +02:00 [INF] GET /api/messages responded 200 in 13ms
+2026-05-19 16:31:46.625 +02:00 [INF] HTTP GET /api/messages responded 200 in 15.0853 ms
+2026-05-19 16:31:48.326 +02:00 [INF] GET /api/users responded 200 in 5ms
+2026-05-19 16:31:48.328 +02:00 [INF] HTTP GET /api/users responded 200 in 7.4334 ms
+2026-05-19 16:32:18.691 +02:00 [INF] OPTIONS /api/auditlogs responded 204 in 0ms
+2026-05-19 16:32:18.693 +02:00 [INF] HTTP OPTIONS /api/auditlogs responded 204 in 2.3789 ms
+2026-05-19 16:32:18.759 +02:00 [INF] GET /api/auditlogs responded 200 in 57ms
+2026-05-19 16:32:18.761 +02:00 [INF] HTTP GET /api/auditlogs responded 200 in 59.4233 ms
+2026-05-19 16:33:42.943 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 16:33:42.944 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 1.8201 ms
+2026-05-19 16:33:43.151 +02:00 [INF] POST /api/auth/login responded 200 in 204ms
+2026-05-19 16:33:43.153 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 205.4418 ms
+2026-05-19 16:33:43.161 +02:00 [INF] OPTIONS /api/messages/my responded 204 in 0ms
+2026-05-19 16:33:43.163 +02:00 [INF] HTTP OPTIONS /api/messages/my responded 204 in 1.8055 ms
+2026-05-19 16:33:43.193 +02:00 [INF] GET /api/messages/my responded 200 in 26ms
+2026-05-19 16:33:43.195 +02:00 [INF] HTTP GET /api/messages/my responded 200 in 28.3489 ms
+2026-05-19 21:20:16.350 +02:00 [INF] OpenWA Messages API started. Swagger: /swagger
+2026-05-19 21:20:21.730 +02:00 [INF] GET /swagger/index.html responded 200 in 1840ms
+2026-05-19 21:20:21.739 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 1852.9089 ms
+2026-05-19 21:20:21.924 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 120ms
+2026-05-19 21:20:21.925 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 121.3850 ms
+2026-05-19 21:20:27.128 +02:00 [INF] OPTIONS /api/messages/my responded 204 in 6ms
+2026-05-19 21:20:27.128 +02:00 [INF] HTTP OPTIONS /api/messages/my responded 204 in 6.7582 ms
+2026-05-19 21:20:27.717 +02:00 [INF] GET /api/messages/my responded 200 in 585ms
+2026-05-19 21:20:27.717 +02:00 [INF] HTTP GET /api/messages/my responded 200 in 585.5790 ms
+2026-05-19 21:24:05.914 +02:00 [INF] GET /swagger/v1/swagger.json responded 200 in 12ms
+2026-05-19 21:24:05.915 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 13.1281 ms
+2026-05-19 21:30:42.652 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 21:30:42.653 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 1.1369 ms
+2026-05-19 21:30:43.125 +02:00 [INF] POST /api/auth/login responded 200 in 468ms
+2026-05-19 21:30:43.125 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 468.8206 ms
+2026-05-19 21:30:43.140 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:30:43.141 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.4795 ms
+2026-05-19 21:30:43.145 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:30:43.145 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.5884 ms
+2026-05-19 21:30:43.181 +02:00 [INF] GET /api/messages responded 200 in 32ms
+2026-05-19 21:30:43.181 +02:00 [INF] HTTP GET /api/messages responded 200 in 33.2407 ms
+2026-05-19 21:30:43.182 +02:00 [INF] GET /api/users responded 200 in 34ms
+2026-05-19 21:30:43.182 +02:00 [INF] HTTP GET /api/users responded 200 in 34.8937 ms
+2026-05-19 21:30:47.743 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:30:47.743 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.8688 ms
+2026-05-19 21:30:47.758 +02:00 [INF] GET /api/users responded 200 in 10ms
+2026-05-19 21:30:47.758 +02:00 [INF] HTTP GET /api/users responded 200 in 10.4131 ms
+2026-05-19 21:30:54.900 +02:00 [INF] OPTIONS /api/auditlogs responded 204 in 0ms
+2026-05-19 21:30:54.900 +02:00 [INF] HTTP OPTIONS /api/auditlogs responded 204 in 0.4376 ms
+2026-05-19 21:30:54.988 +02:00 [INF] GET /api/auditlogs responded 200 in 81ms
+2026-05-19 21:30:54.988 +02:00 [INF] HTTP GET /api/auditlogs responded 200 in 81.2833 ms
+2026-05-19 21:30:57.713 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:30:57.713 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:30:57.713 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.3700 ms
+2026-05-19 21:30:57.713 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.7537 ms
+2026-05-19 21:30:57.728 +02:00 [INF] GET /api/users responded 200 in 11ms
+2026-05-19 21:30:57.728 +02:00 [INF] HTTP GET /api/users responded 200 in 11.6382 ms
+2026-05-19 21:30:57.731 +02:00 [INF] GET /api/messages responded 200 in 15ms
+2026-05-19 21:30:57.732 +02:00 [INF] HTTP GET /api/messages responded 200 in 15.4367 ms
+2026-05-19 21:30:59.892 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:30:59.892 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.4652 ms
+2026-05-19 21:30:59.900 +02:00 [INF] GET /api/users responded 200 in 5ms
+2026-05-19 21:30:59.900 +02:00 [INF] HTTP GET /api/users responded 200 in 6.1915 ms
+2026-05-19 21:31:12.821 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:31:12.821 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.2959 ms
+2026-05-19 21:31:15.271 +02:00 [INF] Session 'whatsapp-session-test123' found with status 'disconnected', UUID=11ee29cb-7c54-4521-8c51-4798d53b7549
+2026-05-19 21:31:15.952 +02:00 [WRN] Start session returned "InternalServerError", deleting stuck session 'whatsapp-session-test123' and recreating...
+2026-05-19 21:31:15.985 +02:00 [INF] Session 'whatsapp-session-test123' not found, creating...
+2026-05-19 21:31:16.023 +02:00 [INF] Session 'whatsapp-session-test123' created: UUID=4da43515-3ab0-4ffb-9da3-0376b96fb0a4
+2026-05-19 21:31:18.216 +02:00 [INF] POST /api/messages responded 201 in 5393ms
+2026-05-19 21:31:18.216 +02:00 [INF] HTTP POST /api/messages responded 201 in 5393.3633 ms
+2026-05-19 21:31:19.744 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:31:19.745 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.3316 ms
+2026-05-19 21:31:19.745 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:31:19.745 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.1906 ms
+2026-05-19 21:31:19.751 +02:00 [INF] GET /api/users responded 200 in 4ms
+2026-05-19 21:31:19.751 +02:00 [INF] HTTP GET /api/users responded 200 in 4.8228 ms
+2026-05-19 21:31:19.756 +02:00 [INF] GET /api/messages responded 200 in 9ms
+2026-05-19 21:31:19.757 +02:00 [INF] HTTP GET /api/messages responded 200 in 10.0498 ms
+2026-05-19 21:37:54.755 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:37:54.756 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.4687 ms
+2026-05-19 21:37:54.758 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:37:54.758 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 1.0038 ms
+2026-05-19 21:37:54.765 +02:00 [INF] GET /api/users responded 200 in 7ms
+2026-05-19 21:37:54.765 +02:00 [INF] HTTP GET /api/users responded 200 in 7.7935 ms
+2026-05-19 21:37:54.769 +02:00 [INF] GET /api/messages responded 200 in 9ms
+2026-05-19 21:37:54.770 +02:00 [INF] HTTP GET /api/messages responded 200 in 10.1205 ms
+2026-05-19 21:38:06.039 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 21:38:06.039 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 0.2035 ms
+2026-05-19 21:38:06.214 +02:00 [INF] POST /api/auth/login responded 200 in 173ms
+2026-05-19 21:38:06.214 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 173.5977 ms
+2026-05-19 21:38:06.226 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:38:06.226 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.3040 ms
+2026-05-19 21:38:06.227 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:38:06.227 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.1753 ms
+2026-05-19 21:38:06.231 +02:00 [INF] GET /api/users responded 200 in 3ms
+2026-05-19 21:38:06.231 +02:00 [INF] HTTP GET /api/users responded 200 in 3.6057 ms
+2026-05-19 21:38:06.235 +02:00 [INF] GET /api/messages responded 200 in 6ms
+2026-05-19 21:38:06.236 +02:00 [INF] HTTP GET /api/messages responded 200 in 6.9458 ms
+2026-05-19 21:38:10.849 +02:00 [INF] GET /api/users responded 200 in 4ms
+2026-05-19 21:38:10.849 +02:00 [INF] HTTP GET /api/users responded 200 in 5.4790 ms
+2026-05-19 21:38:22.450 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:38:22.450 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.2972 ms
+2026-05-19 21:38:26.587 +02:00 [INF] POST /api/messages responded 201 in 4136ms
+2026-05-19 21:38:26.587 +02:00 [INF] HTTP POST /api/messages responded 201 in 4136.4851 ms
+2026-05-19 21:38:28.104 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:38:28.105 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.2276 ms
+2026-05-19 21:38:28.106 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:38:28.106 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.2146 ms
+2026-05-19 21:38:28.111 +02:00 [INF] GET /api/users responded 200 in 4ms
+2026-05-19 21:38:28.112 +02:00 [INF] HTTP GET /api/users responded 200 in 5.4208 ms
+2026-05-19 21:38:28.113 +02:00 [INF] GET /api/messages responded 200 in 5ms
+2026-05-19 21:38:28.113 +02:00 [INF] HTTP GET /api/messages responded 200 in 6.0914 ms
+2026-05-19 21:48:09.223 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 21:48:09.223 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 0.3247 ms
+2026-05-19 21:48:09.409 +02:00 [INF] POST /api/auth/login responded 200 in 184ms
+2026-05-19 21:48:09.409 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 184.4833 ms
+2026-05-19 21:48:09.426 +02:00 [INF] OPTIONS /api/users responded 204 in 0ms
+2026-05-19 21:48:09.426 +02:00 [INF] HTTP OPTIONS /api/users responded 204 in 0.2995 ms
+2026-05-19 21:48:09.428 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:09.429 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2330 ms
+2026-05-19 21:48:09.430 +02:00 [INF] OPTIONS /api/messages responded 204 in 0ms
+2026-05-19 21:48:09.430 +02:00 [INF] HTTP OPTIONS /api/messages responded 204 in 0.5289 ms
+2026-05-19 21:48:09.437 +02:00 [INF] GET /api/users responded 200 in 5ms
+2026-05-19 21:48:09.437 +02:00 [INF] HTTP GET /api/users responded 200 in 5.7649 ms
+2026-05-19 21:48:09.448 +02:00 [INF] GET /api/messages responded 200 in 14ms
+2026-05-19 21:48:09.448 +02:00 [INF] HTTP GET /api/messages responded 200 in 15.0564 ms
+2026-05-19 21:48:11.484 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2051ms
+2026-05-19 21:48:11.484 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2051.2645 ms
+2026-05-19 21:48:14.439 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:14.439 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1968 ms
+2026-05-19 21:48:14.448 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7ms
+2026-05-19 21:48:14.449 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7.7704 ms
+2026-05-19 21:48:17.238 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:17.238 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2216 ms
+2026-05-19 21:48:17.246 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 6ms
+2026-05-19 21:48:17.247 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7.1933 ms
+2026-05-19 21:48:22.245 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:22.245 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.4066 ms
+2026-05-19 21:48:24.302 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2054ms
+2026-05-19 21:48:24.302 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2054.7885 ms
+2026-05-19 21:48:27.544 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:27.544 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1553 ms
+2026-05-19 21:48:27.550 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4ms
+2026-05-19 21:48:27.550 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4.7948 ms
+2026-05-19 21:48:32.540 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:32.540 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.9986 ms
+2026-05-19 21:48:34.610 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2068ms
+2026-05-19 21:48:34.610 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2068.2222 ms
+2026-05-19 21:48:37.536 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:37.537 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.3234 ms
+2026-05-19 21:48:37.544 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 5ms
+2026-05-19 21:48:37.544 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 6.0012 ms
+2026-05-19 21:48:42.547 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:42.547 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.3172 ms
+2026-05-19 21:48:44.600 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2051ms
+2026-05-19 21:48:44.600 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2051.7398 ms
+2026-05-19 21:48:47.541 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:47.541 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2608 ms
+2026-05-19 21:48:47.550 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7ms
+2026-05-19 21:48:47.550 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7.3967 ms
+2026-05-19 21:48:52.248 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:52.248 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.3277 ms
+2026-05-19 21:48:54.301 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2050ms
+2026-05-19 21:48:54.301 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2050.5126 ms
+2026-05-19 21:48:57.245 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:48:57.245 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2402 ms
+2026-05-19 21:48:57.251 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4ms
+2026-05-19 21:48:57.251 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4.7759 ms
+2026-05-19 21:49:02.548 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:02.548 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2993 ms
+2026-05-19 21:49:04.618 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2065ms
+2026-05-19 21:49:04.618 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2065.6457 ms
+2026-05-19 21:49:07.539 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:07.539 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1949 ms
+2026-05-19 21:49:07.545 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4ms
+2026-05-19 21:49:07.545 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4.7963 ms
+2026-05-19 21:49:12.542 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:12.542 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2955 ms
+2026-05-19 21:49:14.583 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2036ms
+2026-05-19 21:49:14.583 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2036.8639 ms
+2026-05-19 21:49:17.543 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:17.543 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1839 ms
+2026-05-19 21:49:17.548 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4ms
+2026-05-19 21:49:17.548 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4.1881 ms
+2026-05-19 21:49:22.543 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:22.543 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1830 ms
+2026-05-19 21:49:24.588 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2043ms
+2026-05-19 21:49:24.588 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2043.6617 ms
+2026-05-19 21:49:27.540 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:27.541 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1930 ms
+2026-05-19 21:49:27.549 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7ms
+2026-05-19 21:49:27.549 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 7.4123 ms
+2026-05-19 21:49:32.542 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:32.542 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.3586 ms
+2026-05-19 21:49:34.607 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2061ms
+2026-05-19 21:49:34.607 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2062.0338 ms
+2026-05-19 21:49:37.533 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:37.534 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.7346 ms
+2026-05-19 21:49:37.541 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4ms
+2026-05-19 21:49:37.541 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 4.2491 ms
+2026-05-19 21:49:42.534 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:42.534 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.3573 ms
+2026-05-19 21:49:44.590 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2053ms
+2026-05-19 21:49:44.590 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2053.4075 ms
+2026-05-19 21:49:47.529 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:47.529 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.3731 ms
+2026-05-19 21:49:47.544 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 10ms
+2026-05-19 21:49:47.544 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 11.2057 ms
+2026-05-19 21:49:52.529 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:52.529 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1574 ms
+2026-05-19 21:49:54.579 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2049ms
+2026-05-19 21:49:54.579 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2049.2158 ms
+2026-05-19 21:49:57.534 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:49:57.534 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.2060 ms
+2026-05-19 21:49:57.552 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 12ms
+2026-05-19 21:49:57.553 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 12.7786 ms
+2026-05-19 21:50:02.226 +02:00 [INF] OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0ms
+2026-05-19 21:50:02.226 +02:00 [INF] HTTP OPTIONS /api/auth/qr/whatsapp-session-test123 responded 204 in 0.1981 ms
+2026-05-19 21:50:04.273 +02:00 [INF] GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2046ms
+2026-05-19 21:50:04.273 +02:00 [ERR] HTTP GET /api/auth/qr/whatsapp-session-test123 responded 500 in 2046.5931 ms
+2026-05-19 21:51:03.687 +02:00 [INF] OPTIONS /api/auth/login responded 204 in 0ms
+2026-05-19 21:51:03.687 +02:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 0.1750 ms
+2026-05-19 21:51:03.882 +02:00 [INF] POST /api/auth/login responded 200 in 194ms
+2026-05-19 21:51:03.882 +02:00 [INF] HTTP POST /api/auth/login responded 200 in 194.2202 ms
